@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.iTenki/baize-memory-mcp",
+  "title": "Baize Memory",
+  "description": "Cross-AI long-term memory via MCP: portrait, daily memory, conflict adjudication.",
+  "repository": {
+    "url": "https://github.com/iTenki/baize-memory-mcp",
+    "source": "github"
+  },
+  "version": "1.2.1",
+  "websiteUrl": "https://baizememory.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://baizememory.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your Baize MCP key>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
