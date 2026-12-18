@@ -1,17 +1,24 @@
-# Baize Memory MCP
+CROSS-AI MCP MEMORY
+
+# Baize Memory
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **日本語** · [한국어](README.ko.md)
 
-> あなたの記憶が、もう一人のあなたになる。
+> Your memory, becoming a second you.
+
+**Daily Memory · Portrait · Skills · Knowledge Graph**
+
+Claude, ChatGPT, Cursor, Codex, WorkBuddy & more
 
 Baize Memory（白澤記憶）は、AI を横断する中立な長期記憶レイヤーです。MCP で一度接続すれば、ある AI ツールで定着した記憶を他のツールでも使えます。ツール切替のたびに好みやプロジェクトを説明し直す必要はありません。
 
 ## 機能
 
-- **メモリ・ポートレート** — あなた自身と働き方を確認できるプロフィール
-- **デイリーメモリ** — 日々の仕事の定着サマリー
+- **Daily Memory（デイリーメモリ）** — 日々の仕事の定着サマリー
+- **Portrait（メモリ・ポートレート）** — あなた自身と働き方を確認できるプロフィール
+- **Skills** — エージェントが呼び出せる再利用可能な知見
+- **Knowledge Graph（ナレッジグラフ）** — 関係をたどって検索できるつながった知識
 - **競合の裁定** — 矛盾は上書きせず、あなたの判断に回します
-- **Skills とナレッジ** — エージェントが呼び出せる再利用可能な知見
 - **エクスポートと削除** — 定着した記憶の書き出し・訂正・削除
 
 ## MCP で接続
@@ -88,3 +95,5 @@ Free $0 · Plus $12/月 · Pro $24/月（早期価格）。詳細：[baizememory
 ## サポート
 
 contact@baizememory.com · ガイド：[baizememory.com](https://baizememory.com)
+
+baizememory.com · Your memory data is never used for model training.

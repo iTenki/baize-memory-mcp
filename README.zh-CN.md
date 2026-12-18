@@ -1,17 +1,24 @@
-# Baize Memory MCP
+CROSS-AI MCP MEMORY
+
+# Baize Memory
 
 [English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-> 沉淀记忆，让 Agent 成为第二个你。
+> Your memory, becoming a second you.
+
+**Daily Memory · Portrait · Skills · Knowledge Graph**
+
+Claude, ChatGPT, Cursor, Codex, WorkBuddy & more
 
 白泽记忆是跨 AI 的中立长期记忆层。通过 MCP 接入一次，在一个 AI 工具里沉淀的记忆，其他工具也能用——换工具不用重新解释你的偏好、项目和决定。
 
 ## 功能
 
-- **记忆画像** — 可审查的你是谁、如何工作
-- **每日记忆** — 日常工作的沉淀摘要
+- **Daily Memory（每日记忆）** — 日常工作的沉淀摘要
+- **Portrait（记忆画像）** — 可审查的你是谁、如何工作
+- **Skills** — Agent 可召回的可复用经验
+- **Knowledge Graph（知识图谱）** — Agent 可沿关系检索的关联知识
 - **记忆冲突裁决** — 矛盾交给你决定，不静默覆盖
-- **Skills 与知识** — Agent 可召回的可复用经验
 - **导出与遗忘** — 导出沉淀记忆、纠正或删除
 
 ## 通过 MCP 接入
@@ -88,3 +95,5 @@ Free $0 · Plus $12/月 · Pro $24/月（早鸟价）。详情：[baizememory.co
 ## 支持
 
 contact@baizememory.com · 指南：[baizememory.com](https://baizememory.com)
+
+baizememory.com · Your memory data is never used for model training.
