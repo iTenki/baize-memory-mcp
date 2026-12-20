@@ -6,9 +6,9 @@ CROSS-AI MCP MEMORY
 
 > Your memory, becoming a second you.
 
-**Daily Memory · Portrait · Skills · Knowledge Graph**
+**Daily Memory · Portrait · Skills · Conflict Adjudication**
 
-Claude, ChatGPT, Cursor, Codex, WorkBuddy & more
+Claude, ChatGPT, Codex, Muse, DeepSeek Harness, etc.
 
 Baize Memory is a cross-AI, neutral long-term memory layer. Connect once via MCP, and the memory you settle in one AI tool is available in the others — no re-explaining your preferences, projects, and decisions every time you switch.
 
@@ -17,7 +17,6 @@ Baize Memory is a cross-AI, neutral long-term memory layer. Connect once via MCP
 - **Daily Memory** — settled summaries of your day-to-day work
 - **Portrait** — a reviewable profile of who you are and how you work
 - **Skills** — reusable know-how your agents can recall
-- **Knowledge Graph** — connected knowledge your agents can traverse
 - **Conflict adjudication** — contradictions are surfaced for your decision, not silently overwritten
 - **Export & forget** — export your settled memory, correct it, or delete it
 
@@ -88,9 +87,9 @@ export BAIZE_KEY="your-key-here"
 
 Your memory data is never used for model training. See the [Privacy Policy](https://baizememory.com/privacy) and [Terms](https://baizememory.com/terms).
 
-## Pricing
+## Plans
 
-Free $0 · Plus $12/month · Pro $24/month (early-bird). Details: [baizememory.com/plans](https://baizememory.com/plans).
+See plans and pricing on the official website: [baizememory.com/plans](https://baizememory.com/plans).
 
 ## Support
 
