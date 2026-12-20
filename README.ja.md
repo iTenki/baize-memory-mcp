@@ -6,9 +6,9 @@ CROSS-AI MCP MEMORY
 
 > Your memory, becoming a second you.
 
-**Daily Memory · Portrait · Skills · Knowledge Graph**
+**Daily Memory · Portrait · Skills · Conflict Adjudication**
 
-Claude, ChatGPT, Cursor, Codex, WorkBuddy & more
+Claude, ChatGPT, Codex, Muse, DeepSeek Harness, etc.
 
 Baize Memory（白澤記憶）は、AI を横断する中立な長期記憶レイヤーです。MCP で一度接続すれば、ある AI ツールで定着した記憶を他のツールでも使えます。ツール切替のたびに好みやプロジェクトを説明し直す必要はありません。
 
@@ -17,7 +17,6 @@ Baize Memory（白澤記憶）は、AI を横断する中立な長期記憶レ�
 - **Daily Memory（デイリーメモリ）** — 日々の仕事の定着サマリー
 - **Portrait（メモリ・ポートレート）** — あなた自身と働き方を確認できるプロフィール
 - **Skills** — エージェントが呼び出せる再利用可能な知見
-- **Knowledge Graph（ナレッジグラフ）** — 関係をたどって検索できるつながった知識
 - **競合の裁定** — 矛盾は上書きせず、あなたの判断に回します
 - **エクスポートと削除** — 定着した記憶の書き出し・訂正・削除
 
@@ -88,9 +87,9 @@ export BAIZE_KEY="your-key-here"
 
 あなたの記憶データがモデル学習に使われることはありません。[プライバシーポリシー](https://baizememory.com/privacy)と[利用規約](https://baizememory.com/terms)をご覧ください。
 
-## 料金
+## プラン
 
-Free $0 · Plus $12/月 · Pro $24/月（早期価格）。詳細：[baizememory.com/plans](https://baizememory.com/plans)。
+プランと価格は公式サイトをご覧ください：[baizememory.com/plans](https://baizememory.com/plans)。
 
 ## サポート
 
