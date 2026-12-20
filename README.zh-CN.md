@@ -6,9 +6,9 @@ CROSS-AI MCP MEMORY
 
 > Your memory, becoming a second you.
 
-**Daily Memory · Portrait · Skills · Knowledge Graph**
+**Daily Memory · Portrait · Skills · Conflict Adjudication**
 
-Claude, ChatGPT, Cursor, Codex, WorkBuddy & more
+Claude, ChatGPT, Codex, Muse, DeepSeek Harness, WorkBuddy, 豆包, Qoder, etc.
 
 白泽记忆是跨 AI 的中立长期记忆层。通过 MCP 接入一次，在一个 AI 工具里沉淀的记忆，其他工具也能用——换工具不用重新解释你的偏好、项目和决定。
 
@@ -17,7 +17,6 @@ Claude, ChatGPT, Cursor, Codex, WorkBuddy & more
 - **Daily Memory（每日记忆）** — 日常工作的沉淀摘要
 - **Portrait（记忆画像）** — 可审查的你是谁、如何工作
 - **Skills** — Agent 可召回的可复用经验
-- **Knowledge Graph（知识图谱）** — Agent 可沿关系检索的关联知识
 - **记忆冲突裁决** — 矛盾交给你决定，不静默覆盖
 - **导出与遗忘** — 导出沉淀记忆、纠正或删除
 
@@ -88,9 +87,9 @@ export BAIZE_KEY="your-key-here"
 
 你的记忆数据永不用于模型训练。见[隐私政策](https://baizememory.com/privacy)与[服务条款](https://baizememory.com/terms)。
 
-## 定价
+## 套餐
 
-Free $0 · Plus $12/月 · Pro $24/月（早鸟价）。详情：[baizememory.com/plans](https://baizememory.com/plans)。
+套餐与价格见官网：[baizememory.com/plans](https://baizememory.com/plans)。
 
 ## 支持
 
